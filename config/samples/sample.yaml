@@ -1,0 +1,14 @@
+apiVersion: governance.kineticgain.com/v1alpha1
+kind: GovernanceDisclosure
+metadata:
+  name: acme-agent-card
+  namespace: default
+spec:
+  type: agent-card
+  wellKnownPath: /.well-known/agent-card.json
+  payload: |
+    {
+      "name": "acme-support-agent",
+      "version": "1.0.0",
+      "description": "Customer support agent for ACME."
+    }

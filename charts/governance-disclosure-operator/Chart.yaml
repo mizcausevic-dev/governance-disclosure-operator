@@ -1,0 +1,17 @@
+apiVersion: v2
+name: governance-disclosure-operator
+description: Kubernetes operator that publishes Kinetic Gain governance documents (AEO, Agent Cards, Tool Cards, disclosures) to /.well-known/ paths as ConfigMaps.
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
+keywords:
+  - kubernetes
+  - operator
+  - governance
+  - ai-governance
+  - well-known
+home: https://suite.kineticgain.com
+sources:
+  - https://github.com/mizcausevic-dev/governance-disclosure-operator
+maintainers:
+  - name: mizcausevic-dev
